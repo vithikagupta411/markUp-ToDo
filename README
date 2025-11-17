@@ -1,0 +1,115 @@
+📘 markUp-ToDo
+A simple, clean, date-wise task tracking app built using Flutter + Dart
+
+markUp-ToDo is a lightweight and responsive task manager where the user first chooses a date and then creates tasks specifically for that day. Each task can include a time, be marked complete, edited, or deleted.
+The UI is clean, minimal, and mobile-friendly with a pleasant sea-green theme.
+
+🚀 Features
+📅 Date-wise Task Management
+
+Choose a date from a calendar
+
+Get redirected to a page showing only that date
+
+Add tasks specific to that day
+
+📝 Add, Edit, Delete Tasks
+
+Add a task title
+
+Optional time for each task
+
+Edit task name and time
+
+Swipe left to delete tasks (mobile friendly)
+
+✅ Completion Tracking
+
+Mark tasks as done using checkboxes
+
+Completed tasks get a clean strike-through effect
+
+💾 Local Storage
+
+Uses SharedPreferences
+
+All tasks stay saved even after closing the app
+
+No backend required
+
+📱💻 Fully Responsive UI
+
+Works smoothly on mobile, web, and desktop
+
+Centralized layout for large screens
+
+Card-style task input area
+
+Sea-green background + white task cards for a modern look
+
+🎨 Beautiful UI Enhancements
+
+Bold headings (Choose Date, Task Date)
+
+Date shown in human-readable format: 18 Nov 2025
+
+Soft shadows, clean spacing & modern look
+
+🛠️ Tech Stack
+Component	Technology
+Framework	Flutter 3.38
+Language	Dart 3.10
+Storage	SharedPreferences
+UI	Material 3
+Platforms	Web, Android, iOS, Desktop
+📂 Project Structure
+markUp/
+│
+├── lib/
+│   └── main.dart
+├── pubspec.yaml
+└── README.md
+
+▶️ How to Run the Project
+1. Enable Web Support
+flutter config --enable-web
+
+2. Install Dependencies
+flutter pub get
+
+3. Run on Chrome
+flutter run -d chrome
+
+4. Run on Android Emulator
+flutter run -d emulator-5554
+
+💡 Future Enhancements
+
+Here are some great ideas to improve the app later:
+
+🔔 Notifications & reminders
+
+📆 Weekly & monthly task overview
+
+☁️ Sync tasks using Firebase
+
+🗂️ Add categories/tags
+
+🌙 Dark mode
+
+📊 Task progress charts
+
+❤️ Purpose of the Project
+
+This project was created to practice Flutter & Dart by building a complete, working application in a single day. It demonstrates:
+
+UI building
+
+State management
+
+Date & time pickers
+
+Local persistent storage
+
+Responsive layout design
+
